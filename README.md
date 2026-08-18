@@ -115,7 +115,10 @@ O terminal deve mostrar algo como `Running on http://0.0.0.0:5000`.
 
 ### 6. Abrir o chat
 
-Acesse **http://localhost:5000** no navegador.
+Acesse **http://localhost:5000** no navegador para acessar localmente.
+
+Acesse **https://hr-msg-horizonte-atlantico.onrender.com/** no navegador para acessar no cloud.
+
 
 ### 7. Testar a conversa
 
