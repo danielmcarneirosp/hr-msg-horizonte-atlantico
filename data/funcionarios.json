@@ -1,0 +1,114 @@
+[
+  {
+    "nome": "Ana Beatriz Souza Lima",
+    "data_nascimento": "1990-04-12",
+    "cargo": "Analista de Recursos Humanos",
+    "departamento": "Departamento Pessoal",
+    "saldo_ferias": "18 dias",
+    "regime": "Híbrido",
+    "salario": "R$ 6.200,00",
+    "data_admissao": "2019-03-04",
+    "banco_horas": "6h30 positivas"
+  },
+  {
+    "nome": "Carlos Eduardo Ferreira Santos",
+    "data_nascimento": "1985-11-23",
+    "cargo": "Desenvolvedor de Software Pleno",
+    "departamento": "Tecnologia da Informação",
+    "saldo_ferias": "30 dias",
+    "regime": "Remoto",
+    "salario": "R$ 9.800,00",
+    "data_admissao": "2021-07-19",
+    "banco_horas": "2h00 negativas"
+  },
+  {
+    "nome": "Mariana Costa Oliveira",
+    "data_nascimento": "1993-02-08",
+    "cargo": "Coordenadora de Remuneração e Benefícios",
+    "departamento": "Remuneração e Benefícios",
+    "saldo_ferias": "10 dias",
+    "regime": "Híbrido",
+    "salario": "R$ 11.500,00",
+    "data_admissao": "2018-01-15",
+    "banco_horas": "0h00",
+    "gestor": "Sim"
+  },
+  {
+    "nome": "João Pedro Almeida Rocha",
+    "data_nascimento": "1998-09-30",
+    "cargo": "Assistente Administrativo",
+    "departamento": "Atração e Seleção",
+    "saldo_ferias": "24 dias",
+    "regime": "Presencial",
+    "salario": "R$ 3.400,00",
+    "data_admissao": "2023-05-02",
+    "banco_horas": "1h15 positivas"
+  },
+  {
+    "nome": "Fernanda Ribeiro Martins",
+    "data_nascimento": "1988-06-17",
+    "cargo": "Business Partner de RH",
+    "departamento": "Business Partners (BP-RH)",
+    "saldo_ferias": "15 dias",
+    "regime": "Híbrido",
+    "salario": "R$ 13.200,00",
+    "data_admissao": "2017-10-09",
+    "banco_horas": "3h45 positivas"
+  },
+  {
+    "nome": "Rafael Henrique Souza Barbosa",
+    "data_nascimento": "1996-12-01",
+    "cargo": "Técnico de Segurança do Trabalho",
+    "departamento": "Saúde, Segurança e Qualidade de Vida (SST/QVT)",
+    "saldo_ferias": "20 dias",
+    "regime": "Presencial",
+    "salario": "R$ 5.100,00",
+    "data_admissao": "2020-02-24",
+    "banco_horas": "0h30 negativas"
+  },
+  {
+    "nome": "Juliana Alves Pereira",
+    "data_nascimento": "1991-03-27",
+    "cargo": "Analista de Treinamento e Desenvolvimento",
+    "departamento": "Treinamento e Desenvolvimento (T&D)",
+    "saldo_ferias": "28 dias",
+    "regime": "Remoto",
+    "salario": "R$ 6.800,00",
+    "data_admissao": "2022-08-11",
+    "banco_horas": "4h20 positivas"
+  },
+  {
+    "nome": "Bruno Cardoso Nascimento",
+    "data_nascimento": "1994-07-05",
+    "cargo": "Analista Financeiro",
+    "departamento": "Financeiro",
+    "saldo_ferias": "12 dias",
+    "regime": "Híbrido",
+    "salario": "R$ 7.300,00",
+    "data_admissao": "2019-11-20",
+    "banco_horas": "1h00 negativas"
+  },
+  {
+    "nome": "Patrícia Gomes Carvalho",
+    "data_nascimento": "1987-01-14",
+    "cargo": "Gerente de Gente e Gestão",
+    "departamento": "Diretoria de Gente e Gestão",
+    "saldo_ferias": "8 dias",
+    "regime": "Híbrido",
+    "salario": "R$ 18.900,00",
+    "data_admissao": "2015-04-06",
+    "banco_horas": "0h00",
+    "gestor": "Sim"
+  },
+  {
+    "nome": "Thiago Mendes Araújo",
+    "data_nascimento": "2000-05-19",
+    "cargo": "Jovem Aprendiz",
+    "departamento": "Departamento Pessoal",
+    "saldo_ferias": "0 dias (menos de 12 meses de casa)",
+    "regime": "Presencial",
+    "salario": "R$ 1.412,00",
+    "data_admissao": "2025-09-01",
+    "banco_horas": "0h00"
+  }
+]

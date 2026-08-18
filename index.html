@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HR MSG — Horizonte Atlântico</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="chat-app">
+    <header class="chat-header">
+      <div class="chat-header-logo">HA</div>
+      <div class="chat-header-text">
+        <h1>HR MSG</h1>
+        <p>Assistente virtual de RH — Horizonte Atlântico S.A.</p>
+      </div>
+    </header>
+
+    <main id="chat-window" class="chat-window" aria-live="polite"></main>
+
+    <div id="typing-indicator" class="typing-indicator hidden">
+      <span></span><span></span><span></span>
+    </div>
+
+    <form id="chat-form" class="chat-input-area">
+      <input
+        id="chat-input"
+        type="text"
+        placeholder="Digite sua dúvida de RH..."
+        autocomplete="off"
+        required
+      />
+      <button type="submit" id="send-button" aria-label="Enviar">Enviar</button>
+    </form>
+
+    <footer class="chat-footer">
+      <p>
+        💡 Você pode perguntar sobre: <strong>férias</strong>, <strong>banco de horas</strong>,
+        <strong>benefícios</strong> (VA/VR, saúde, odontológico), <strong>salário</strong>,
+        <strong>jornada e home office</strong>, <strong>admissão e desligamento</strong>,
+        entre outros assuntos de RH da Horizonte Atlântico.
+      </p>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
