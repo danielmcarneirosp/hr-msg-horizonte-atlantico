@@ -6,6 +6,8 @@ responde dúvidas de RH com base no **Manual de RH da empresa** (PDF oficial) e 
 **tabela mock de funcionários**, seguindo regras rígidas de identificação e de não invenção
 de dados pessoais.
 
+**Repositório:** https://github.com/danielmcarneirosp/hr-msg-horizonte-atlantico
+
 ![Tela do chat HR MSG](docs/screenshot-chat.png)
 
 ## O que o projeto faz
